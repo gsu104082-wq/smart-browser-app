@@ -3,12 +3,12 @@ plugins {
 }
 
 android {
-    namespace 'com.smartbrowser.app'
+    namespace 'com.example.smartbrowser'
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.smartbrowser.app"
-        minSdk 23
+        applicationId "com.example.smartbrowser"
+        minSdk 21
         targetSdk 34
         versionCode 1
         versionName "1.0"
