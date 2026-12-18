@@ -3,12 +3,12 @@ plugins {
 }
 
 android {
-    namespace 'com.example.smartbrowser'
+    namespace 'com.alpha.xk.apkextractor'
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.example.smartbrowser"
-        minSdk 21
+        applicationId "com.alpha.xk.apkextractor"
+        minSdk 24
         targetSdk 34
         versionCode 1
         versionName "1.0"
